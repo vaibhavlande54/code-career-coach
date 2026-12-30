@@ -1,0 +1,78 @@
+s1	lists support mutation and append whereas tuples keep fixed elements
+s1	Use a mutable list for an expanding queue and an immutable tuple for coordinates
+s1	An immutable tuple cannot replace its items while a list can be edited
+s2	SQL inner join returns matched records; left join retains all rows of the left table and fills missing right columns with null
+s2	An inner join excludes unmatched rows, a left outer join keeps the left side
+s2	join customers and orders, keep customers who have no orders with null order data
+s3	Use a hash set to remember elements and detect repeated values in one pass
+s3	Scan an array and insert into a set; membership finds duplicates in linear expected time
+s3	Hashing uses extra memory to find duplicate entries efficiently O(n)
+s4	Encapsulation uses private fields and public methods to control access to state
+s4	A Java class hides internal data and validates updates through getters setters or methods
+s4	Keep balance private and validate a deposit to preserve the object's invariants
+s5	Test below at and above free shipping threshold and assert exact fee
+s5	Boundary value tests at 499 500 501 verify free shipping and paid shipping
+s5	For a shipping function test normal amounts invalid input and threshold regression
+s6	Inspect HTTP 500 error logs and reproduce failing request, isolate bug and add regression test
+s6	Server API failure investigation begins by checking traces, recent changes, reproducing request
+s6	Find the exception in server logs, fix root cause and verify the failing endpoint
+d1	Overfitting means the model memorizes noise, training score high but validation performance low
+d1	Regularization constrains complex models; evaluate generalization on held out validation data
+d1	A large train validation gap suggests overfitting; collect more data or use simpler model
+d2	Precision means correct positives among predictions; recall measures found positives among true positives
+d2	An imbalanced rare event dataset makes accuracy misleading; choose threshold with costs of false positives and false negatives
+d2	Track precision and recall for class imbalance and choose tradeoff according to consequences
+d3	Inspect missingness, impute median or drop rows, learn transformations on training data only
+d3	Handle null values by investigating missing patterns and fitting imputation before applying to test set
+d3	Use training split to fit a missing value imputer and avoid leakage
+d4	Group by aggregates rows by category; HAVING filters aggregate groups after grouping while WHERE filters input rows
+d4	SQL aggregate totals grouped by key and filter groups using HAVING SUM
+d4	WHERE works before aggregation; HAVING restricts results of GROUP BY
+d5	Hold out user interactions using temporal split and evaluate ranking with recall at K and NDCG against popularity
+d5	Use held-out recommendations to measure hit rate and MRR, compare popularity baseline
+d5	Evaluate ranked items offline by withholding positive interactions, compare ranking metrics and data coverage
+d6	Restrict agent tool permissions allowlist actions validate schemas log failures and test timeouts
+d6	Safe tool-using agents need bounded scopes confirmation before side effects and structured input checks
+d6	Add argument validation, permissions, retries with limits, logging, and human approval for risky tools
+a1	Find Excel duplicates with COUNTIF on a consistent ID key and review matches before removal
+a1	Use spreadsheet unique identifiers and conditional formatting to flag repeated records
+a1	Define duplicate key then use remove duplicates only after checking original rows
+a2	Check missing values duplicate records valid ranges units and data sources before reporting
+a2	Data quality audit includes null counts duplicates outliers definitions and dates
+a2	Verify completeness accuracy source metadata and inconsistent fields before sharing a dataset
+a3	SQL SELECT product_id SUM(amount) FROM sales GROUP BY product_id
+a3	Aggregate sales amounts by product key using SUM and check currency units
+a3	Find each product total with GROUP BY and SUM on revenue transactions
+a4	Revenue increased while profit fell: investigate rising expenses discounts product mix and margin
+a4	Compare costs and sales mix across periods to explain lower profit despite higher revenue
+a4	Review gross margin cost of goods pricing and operating expenses by segment
+a5	Communicate preliminary finding with supporting evidence and limitations then propose validation
+a5	Present an uncertain result and explain its assumptions, let stakeholders know next steps
+a5	State uncertainty and sample limitations, show data and offer a test before making a decision
+a6	Design sales dashboard around team decisions revenue conversion metrics trend charts and filters
+a6	Choose audience KPIs then build time series and segment filters, validate with users
+a6	Show sales team actionable performance metrics and filter by date territory and product
+b1	A difficult project had a broken export; I reproduced it fixed parser and tested edge cases
+b1	My challenge was to build a feature on deadline; I implemented it and learned to plan tests
+b1	I faced a project problem, researched alternatives, carried out my role and reported the result
+b2	Feedback from a peer said my explanation was unclear, I revised it and asked for another review
+b2	I received suggestions about code readability, changed the structure and learned to request feedback early
+b2	A mentor gave feedback on presentations so I practiced and improved the examples
+b3	List deadlines and impact, communicate tradeoffs, align priorities with stakeholders and schedule time
+b3	When deadlines compete I check urgency dependencies and impact then agree a plan
+b3	Prioritize high impact tasks, communicate conflicting due dates and reassess the schedule
+b4	I missed a bug, owned the mistake, reproduced it, fixed it and added a regression test
+b4	I made an error in a report, corrected it and created a checklist to prevent recurrence
+b4	My mistake caused a failure; I took responsibility and learned to verify changes
+b5	I am learning Python and SQL, built a project demonstrating these skills, and want to apply them to this role
+b5	My background includes software development projects, testing and teamwork relevant to this position
+b5	Introduce my skills with a concrete project and explain why they fit the team role
+b6	I listened to a teammate's different perspective, compared options using evidence and agreed on an experiment
+b6	A colleague disagreed with me; we respectfully discussed alternatives and reached a shared decision
+b6	We resolved a disagreement by listening, evaluating facts and agreeing an approach together
+other	I cooked rice with lentils for dinner yesterday
+other	My bus ride lasted two hours and the weather was rainy
+other	I like watching cricket on weekends
+other	The film had music and beautiful mountain scenery
+other	I bought a new jacket from a shop near home
+other	I walked through a garden and saw flowers

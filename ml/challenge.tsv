@@ -1,0 +1,12 @@
+s2	related	INNER JOIN only keeps matching rows; a left join retains all left-side records and nulls for missing matches.
+s2	related	Left join returns matching rows only and inner join returns all left rows.
+s2	review	I cooked rice and lentils yesterday.
+s2	uncertain	I do not know.
+s2	uncertain	Python SQL Java array function technical computer.
+s2	uncertain	zzzzqv blorp flarg
+s1	uncertain	पायथन में ट्यूपल immutable है
+d1	related	The model memorizes training noise, and the validation score degrades.
+d1	review	The train arrived at the station.
+a3	related	Group sales by product id and compute sum of amount per group.
+a3	uncertain	yes.
+b3	related	Compare deadlines, prioritize impact and communicate the schedule.

@@ -1,0 +1,459 @@
+[
+  {
+    "id": "sum-positive",
+    "title": "Sum positive numbers",
+    "level": "Easy",
+    "tags": [
+      "Array",
+      "Loops",
+      "Aptitude"
+    ],
+    "prompt": "Given an integer array, return the sum of strictly positive elements. Empty input returns 0.",
+    "example": "[5,-2,0,7] → 12",
+    "cases": [
+      [
+        [
+          5,
+          -2,
+          0,
+          7
+        ],
+        0,
+        12
+      ],
+      [
+        [],
+        0,
+        0
+      ],
+      [
+        [
+          -4,
+          -3
+        ],
+        0,
+        0
+      ],
+      [
+        [
+          2
+        ],
+        0,
+        2
+      ]
+    ],
+    "approach": "Scan once, adding only values greater than zero.",
+    "complexity": "O(n) time, O(1) auxiliary space",
+    "hint": "Keep a running total."
+  },
+  {
+    "id": "first-index",
+    "title": "First matching index",
+    "level": "Easy",
+    "tags": [
+      "Array",
+      "Search"
+    ],
+    "prompt": "Return the zero-based index of the first occurrence of target, or −1 if absent. This also handles an empty array.",
+    "example": "[8,3,8], target 8 → 0",
+    "cases": [
+      [
+        [
+          8,
+          3,
+          8
+        ],
+        8,
+        0
+      ],
+      [
+        [
+          1,
+          5,
+          9
+        ],
+        9,
+        2
+      ],
+      [
+        [],
+        1,
+        -1
+      ],
+      [
+        [
+          3,
+          3
+        ],
+        7,
+        -1
+      ]
+    ],
+    "approach": "Visit elements in order and stop at the first match.",
+    "complexity": "O(n) time, O(1) auxiliary space",
+    "hint": "Return immediately after finding target."
+  },
+  {
+    "id": "count-even",
+    "title": "Count even elements",
+    "level": "Easy",
+    "tags": [
+      "Array",
+      "Arithmetic",
+      "Aptitude"
+    ],
+    "prompt": "Count the elements evenly divisible by 2, including zero and negative even integers.",
+    "example": "[4,-3,0,-8] → 3",
+    "cases": [
+      [
+        [
+          4,
+          -3,
+          0,
+          -8
+        ],
+        0,
+        3
+      ],
+      [
+        [],
+        0,
+        0
+      ],
+      [
+        [
+          1,
+          3,
+          5
+        ],
+        0,
+        0
+      ],
+      [
+        [
+          -2
+        ],
+        0,
+        1
+      ]
+    ],
+    "approach": "Increment a counter when the remainder modulo two is zero.",
+    "complexity": "O(n) time, O(1) auxiliary space",
+    "hint": "Check value mod 2."
+  },
+  {
+    "id": "binary-search",
+    "title": "Binary search",
+    "level": "Medium",
+    "tags": [
+      "Array",
+      "Search",
+      "Complexity"
+    ],
+    "prompt": "Given an ascending array of distinct integers and a target, return its zero-based position or −1.",
+    "example": "[2,6,8,11], target 8 → 2",
+    "cases": [
+      [
+        [
+          2,
+          6,
+          8,
+          11
+        ],
+        8,
+        2
+      ],
+      [
+        [],
+        0,
+        -1
+      ],
+      [
+        [
+          1
+        ],
+        1,
+        0
+      ],
+      [
+        [
+          2,
+          6
+        ],
+        5,
+        -1
+      ]
+    ],
+    "approach": "Maintain inclusive low/high bounds; halve the search range on every comparison. Use low + (high−low)/2 to avoid midpoint overflow.",
+    "complexity": "O(log n) time, O(1) auxiliary space",
+    "hint": "Discard the half that cannot contain the value."
+  },
+  {
+    "id": "max-subarray",
+    "title": "Maximum contiguous sum",
+    "level": "Medium",
+    "tags": [
+      "Array",
+      "Dynamic Programming"
+    ],
+    "prompt": "Return the maximum sum over nonempty contiguous subarrays; define the result for an empty array as 0.",
+    "example": "[-2,4,-1,3,-8] → 6",
+    "cases": [
+      [
+        [
+          -2,
+          4,
+          -1,
+          3,
+          -8
+        ],
+        0,
+        6
+      ],
+      [
+        [
+          -5,
+          -2,
+          -8
+        ],
+        0,
+        -2
+      ],
+      [
+        [],
+        0,
+        0
+      ],
+      [
+        [
+          7
+        ],
+        0,
+        7
+      ]
+    ],
+    "approach": "Kadane’s algorithm: at each element choose between starting a new segment or extending the current segment; track the best.",
+    "complexity": "O(n) time, O(1) auxiliary space",
+    "hint": "A negative running sum can hurt the next segment."
+  },
+  {
+    "id": "sorted-pair",
+    "title": "Pair sum in sorted array",
+    "level": "Medium",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "Search"
+    ],
+    "prompt": "Given a nondecreasing integer array and target, return 1 if two distinct positions sum to target and 0 otherwise.",
+    "example": "[1,3,6,9], target 10 → 1",
+    "cases": [
+      [
+        [
+          1,
+          3,
+          6,
+          9
+        ],
+        10,
+        1
+      ],
+      [
+        [
+          1,
+          2,
+          4
+        ],
+        8,
+        0
+      ],
+      [
+        [
+          4,
+          4
+        ],
+        8,
+        1
+      ],
+      [
+        [
+          2
+        ],
+        4,
+        0
+      ]
+    ],
+    "approach": "Start pointers at both ends. Move the lower pointer right if sum is too small, otherwise move the higher pointer left.",
+    "complexity": "O(n) time, O(1) auxiliary space",
+    "hint": "Sorted order gives a direction for the next comparison."
+  },
+  {
+    "id": "min-coins",
+    "title": "Minimum coins",
+    "level": "Hard",
+    "tags": [
+      "Dynamic Programming",
+      "Optimization"
+    ],
+    "prompt": "Given positive coin denominations (unlimited supply) and target from 0 to 10000, return the fewest coins to make target, or −1 if impossible.",
+    "example": "[1,3,4], target 6 → 2",
+    "cases": [
+      [
+        [
+          1,
+          3,
+          4
+        ],
+        6,
+        2
+      ],
+      [
+        [
+          2
+        ],
+        3,
+        -1
+      ],
+      [
+        [],
+        0,
+        0
+      ],
+      [
+        [
+          5,
+          7
+        ],
+        14,
+        2
+      ],
+      [
+        [
+          3
+        ],
+        1,
+        -1
+      ]
+    ],
+    "approach": "Let dp[v] be the minimum coins for amount v. Initialize dp[0]=0 and other cells to target+1. For each amount try every coin.",
+    "complexity": "O(n·target) time, O(target) auxiliary space",
+    "hint": "A solution for a smaller amount can be reused."
+  },
+  {
+    "id": "lis",
+    "title": "Longest increasing subsequence",
+    "level": "Hard",
+    "tags": [
+      "Dynamic Programming",
+      "Array"
+    ],
+    "prompt": "Return the length of the longest strictly increasing subsequence, not necessarily contiguous. Empty input returns 0. Up to 2000 elements.",
+    "example": "[3,1,2,5,4,7] → 4",
+    "cases": [
+      [
+        [
+          3,
+          1,
+          2,
+          5,
+          4,
+          7
+        ],
+        0,
+        4
+      ],
+      [
+        [
+          2,
+          2,
+          2
+        ],
+        0,
+        1
+      ],
+      [
+        [],
+        0,
+        0
+      ],
+      [
+        [
+          5,
+          4,
+          3,
+          2
+        ],
+        0,
+        1
+      ],
+      [
+        [
+          1,
+          2,
+          3
+        ],
+        0,
+        3
+      ]
+    ],
+    "approach": "dp[i] is the longest increasing subsequence ending at i. Initialize each nonempty position to 1 and check earlier smaller elements.",
+    "complexity": "O(n²) time, O(n) auxiliary space",
+    "hint": "Do not require adjacent elements; compare each earlier endpoint."
+  },
+  {
+    "id": "min-jumps",
+    "title": "Minimum jumps to last index",
+    "level": "Hard",
+    "tags": [
+      "Dynamic Programming",
+      "Optimization"
+    ],
+    "prompt": "Each nonnegative integer gives the maximum jump distance from that position. Return minimum jumps from first to last, −1 if unreachable, and 0 for empty or one element. Up to 2000 elements.",
+    "example": "[2,3,1,1,4] → 2",
+    "cases": [
+      [
+        [
+          2,
+          3,
+          1,
+          1,
+          4
+        ],
+        0,
+        2
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        0,
+        -1
+      ],
+      [
+        [],
+        0,
+        0
+      ],
+      [
+        [
+          0
+        ],
+        0,
+        0
+      ],
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        0,
+        2
+      ]
+    ],
+    "approach": "dp[i] is the shortest path length to position i in a forward-only graph. Check previous reachable positions that can jump to i.",
+    "complexity": "O(n²) time, O(n) auxiliary space (greedy O(n) possible)",
+    "hint": "Use a sentinel for unreachable states."
+  }
+]

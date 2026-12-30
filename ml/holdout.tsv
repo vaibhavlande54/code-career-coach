@@ -1,0 +1,52 @@
+s1	A tuple is immutable; a mutable list lets me remove or add an element.
+s1	A list can be altered after construction but a tuple's contents are fixed.
+s2	A left outer join preserves unmatched left records with NULL values whereas an inner join selects matches.
+s2	Inner join returns intersection. Left join keeps every left customer even without purchases.
+s3	I would maintain a set of seen array elements as I traverse, with linear time and space.
+s3	Check set membership once per item and flag repeated values.
+s4	Keep the account's fields private; withdrawal is a public method that checks the amount.
+s4	Hide object state and expose an interface to enforce valid changes.
+s5	Try the three prices around the threshold and assert the expected fee for each.
+s5	Use boundary tests: below free shipping, exact cutoff, above cutoff and bad inputs.
+s6	Start with server exception logs, recreate the API response and verify a regression test.
+s6	Inspect stack trace for HTTP status 500, reproduce endpoint and isolate root cause.
+d1	Training accuracy rises while held out validation gets worse; regularization may help.
+d1	The model fits random training fluctuations rather than patterns that generalize.
+d2	Accuracy can hide missed rare events; examine false negatives and false positives.
+d2	Recall tracks positives caught, precision tracks predicted positives that were correct.
+d3	Check why nulls appear; train the median imputer on the training fold and transform validation.
+d3	Investigate the missing data mechanism before deciding whether to fill or remove values.
+d4	Use HAVING to select groups after applying GROUP BY and an aggregate.
+d4	WHERE eliminates individual rows, HAVING filters aggregated rows.
+d5	Evaluate with Recall@K on held out item clicks and compare a simple popularity baseline.
+d5	Withhold some interactions and see if the top recommendations recover them, use ranking metrics.
+d6	Use least privilege for tools, check arguments, and record failures with tests.
+d6	An agent should confirm consequential calls and limit its available tools and permissions.
+a1	Flag repeated customer IDs in Excel using COUNTIF, look at ambiguous rows first.
+a1	Deduplicate spreadsheet records by a verified identifying column, preserving the original.
+a2	I check nulls and duplicates, validate ranges, units and source freshness.
+a2	Confirm the dataset definitions and completeness before calculating any report.
+a3	Group sales rows by product and sum the transaction amount.
+a3	Use SUM(price) with GROUP BY product_id to compute product totals.
+a4	Check whether cost increases or discounting reduced margins even while revenue grew.
+a4	Inspect product mix and expenses, compare the same time periods.
+a5	State the finding as provisional, share evidence, explain limits and suggest a validation step.
+a5	Tell the stakeholder where uncertainty comes from and propose the next test.
+a6	Start with who uses the dashboard; show revenue trends and conversion filters.
+a6	Use KPIs that support decisions with time series and product segment breakdowns.
+b1	I owned a challenging feature, implemented and tested it, and learned from the result.
+b1	The project goal was difficult; I investigated the issue and built a solution.
+b2	A reviewer gave me feedback that my slides were confusing. I revised the slides and improved clarity.
+b2	I listened to a suggested change and practiced a new approach after a review.
+b3	I compare deadlines, agree priorities, communicate conflicts and make a schedule.
+b3	Review urgency and impact, align with my manager and adjust the work plan.
+b4	I caused a parsing error, corrected it and learned to add tests.
+b4	I took responsibility for my mistake, fixed it and made a validation checklist.
+b5	My skills include SQL and analysis; my project shows those skills and fits this role.
+b5	I present my experience, what I built, and why it relates to the position.
+b6	I listened to a different point of view, discussed evidence and agreed a solution.
+b6	A teammate disagreed; we compared requirements and resolved the conflict together.
+other	The train arrived at the station when it started raining.
+other	This recipe uses carrots potatoes and spices.
+other	I played football and listened to music.
+other	We spent the afternoon walking along the beach.

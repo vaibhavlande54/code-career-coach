@@ -1,0 +1,15 @@
+{
+  "name": "code-career-coach",
+  "version": "1.3.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/engine.test.mjs && node tests/ml.test.mjs && node tests/learning.test.mjs && node tests/theme.test.mjs && node tests/prep.test.mjs && node tests/android-export.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "Vaibhav Lande",
+  "license": "GPL-3.0-only"
+}
