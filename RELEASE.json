@@ -1,0 +1,28 @@
+{
+  "project": "Code & Career Coach",
+  "version": "1.3.1",
+  "display_version": "1.3.1",
+  "creator_and_project_owner": "Vaibhav Lande",
+  "copyright": "Copyright (c) 2026 Vaibhav Lande",
+  "implementation": "AI-assisted implementation",
+  "license": "GPL-3.0-only",
+  "original_release_date": "2026-12-30",
+  "documentation_date": "2026-12-30",
+  "original_release_commit": "62475ec49a7dacde9dc6e6110aaaf29446994105",
+  "documented_source_commit": "62475ec49a7dacde9dc6e6110aaaf29446994105",
+  "source_repository": "https://github.com/vaibhavlande54/code-career-coach",
+  "live_app": "https://vaibhavlande54.github.io/code-career-coach/",
+  "release_notes": "https://vaibhavlande54.github.io/code-career-coach/release.html",
+  "historical_validation": [
+    "Initial release has 71 tracked files.",
+    "Python-trained supervised English NLP topic classifier: 48/52 top-1 and 51/52 top-3 matches on separately authored synthetic held-out fixtures.",
+    "273 DSA sample/edge executions passed across Python, Java, JavaScript, TypeScript, C, C++ and Bash; nine other language solution sets were not executed.",
+    "18 language/technology tracks, 90 original practice questions and 11 company-style guides.",
+    "Signed Android beta APK signature was verified; physical phone installation was not verified."
+  ],
+  "limitations": [
+    "The classifier measures answer-topic relevance, not truth, answer correctness, job suitability, or hiring performance. Company-style guides are not official interview questions or guaranteed hiring formats. Synthetic, limited fixtures do not establish generalized performance.",
+    "APK SHA-256: de3d9d4fe8b93f37cb81572842b34cecab68c35227e3c6a6609dd24309947e95. See android/README.md and MODEL-CARD.md for detailed limitations."
+  ],
+  "integrity_notice": "SHA-256 identifies file contents and Git commits record repository history; these are not legal registration, proof of exclusive authorship, or proof of unaided human implementation."
+}

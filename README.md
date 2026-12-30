@@ -60,3 +60,7 @@ The DSA library includes 9 bounded integer-array challenges in three levels, wit
 
 ## Android app
 [Download signed Android APK](https://vaibhavlande54.github.io/code-career-coach/Code-Career-Coach-Android-v1.3.1.apk). See android/README.md for build details, checksum and limits.
+
+## Release and provenance
+
+[Version, attribution and validation record](RELEASE.md) · [Published release record](https://vaibhavlande54.github.io/code-career-coach/release.html) · [Software citation](CITATION.cff).

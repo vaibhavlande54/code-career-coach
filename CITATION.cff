@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Code & Career Coach"
+type: software
+authors:
+  - given-names: Vaibhav
+    family-names: Lande
+version: "1.3.1"
+date-released: "2026-12-30"
+url: "https://vaibhavlande54.github.io/code-career-coach/"
+repository-code: "https://github.com/vaibhavlande54/code-career-coach"
+license: GPL-3.0-only
